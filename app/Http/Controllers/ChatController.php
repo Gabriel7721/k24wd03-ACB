@@ -8,7 +8,7 @@ class ChatController extends Controller
 {
     public function chat(Request $req)
     {
-        // $apiKey = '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'
+
         $apiKey = env('GROQ_API_KEY', '');
         $model = $req->string('model')->toString() ?: 'llama-3.3-70b-versatile';
         // [{role:'user' | 'system' | 'assistant', content: '...'}];
